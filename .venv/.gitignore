@@ -1,0 +1,7 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+
+# === Kaizen Project Exclusions ===
+.env              # CRITICAL: Contains your GEMINI_API_KEY and NEWSAPI_KEY
+temp.mp3          # Temporary file created by the speak() function
+__pycache__/      # Files created by Python interpreter
+*.pyc             # Compiled Python files
